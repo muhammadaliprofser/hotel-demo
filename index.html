@@ -1,0 +1,1063 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Amber Pearl Hotel &amp; Suites, Lahore | Rooms, Suites and Booking — Demo Website</title>
+<meta name="description" content="The Amber Pearl Hotel and Suites demo website: deluxe rooms, executive rooms and family suites in Lahore with clear PKR prices per night, amenities, gallery, offers and online booking.">
+<link rel="canonical" href="https://muhammadaliprofser.github.io/hotel-demo/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Amber Pearl Hotel &amp; Suites, Lahore | Rooms, Suites and Booking">
+<meta property="og:description" content="Deluxe rooms, executive rooms and family suites with clear prices per night, pool, spa, restaurant and easy online booking.">
+<meta property="og:url" content="https://muhammadaliprofser.github.io/hotel-demo/">
+<meta property="og:image" content="https://muhammadaliprofser.github.io/hotel-demo/og-image.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Amber Pearl Hotel &amp; Suites, Lahore">
+<meta name="twitter:description" content="Rooms and suites with clear PKR prices, amenities, gallery, offers and online booking.">
+<meta name="twitter:image" content="https://muhammadaliprofser.github.io/hotel-demo/og-image.svg">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https://images.unsplash.com data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self' 'unsafe-inline'; connect-src 'self'; base-uri 'self'; form-action 'self' https://wa.me">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<!-- Analytics placeholder: add the client measurement ID here after launch. No tracking code is active in this demo. -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Hotel","name":"The Amber Pearl Hotel and Suites","description":"Demo website — sample content. Rooms, suites, pool, spa and restaurant in Lahore.","url":"https://muhammadaliprofser.github.io/hotel-demo/","telephone":"+92-300-1234567","priceRange":"PKR 14,500 - PKR 68,000","address":{"@type":"PostalAddress","streetAddress":"48 Main Boulevard, Gulberg III","addressLocality":"Lahore","addressCountry":"PK"},"checkinTime":"14:00","checkoutTime":"12:00"}
+</script>
+<style>
+:root{--wine:#5c1122;--wine2:#3f0b18;--wine3:#7a1a30;--cream:#f6ecdc;--cream2:#efe0c8;--bronze:#7c4f16;--bronze2:#b07d3c;--ink:#2e1a1c;--muted:#5d4642;--bg:#faf5ec;--surface:#fffdf8;--line:#e4d5bd;--ok:#176b3a;--radius:18px;--gutter:clamp(16px,4vw,44px);--space:clamp(42px,6.5vw,84px);--shadow:0 18px 44px rgba(63,11,24,.16);--shadow3d:0 6px 0 #2c0711,0 16px 28px rgba(92,17,34,.30)}
+[data-theme="dark"]{--bg:#1c0b11;--surface:#2a121b;--ink:#f6ecdc;--muted:#e2cfba;--line:#4a2632;--cream2:#331824;--bronze:#e3ac60;--shadow:0 18px 44px rgba(0,0,0,.45)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:clamp(15px,1.05vw,17px);overflow-x:hidden}
+img{max-width:100%;display:block}a{color:var(--bronze);font-weight:600}:focus-visible{outline:3px solid var(--bronze2);outline-offset:3px;border-radius:6px}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.12;margin:0 0 .45em}h1{font-size:clamp(2rem,4.4vw,3.5rem)}h2{font-size:clamp(1.65rem,3.1vw,2.5rem)}h3{font-size:clamp(1.08rem,1.6vw,1.3rem)}p{margin:0 0 1em}
+.wrap{max-width:1220px;margin:auto;padding-inline:var(--gutter)}
+.skip{position:absolute;left:-999px;top:8px;background:var(--wine);color:#fff;padding:10px 16px;border-radius:10px;z-index:400}.skip:focus{left:8px}
+#progress{position:fixed;top:0;left:0;height:4px;background:linear-gradient(90deg,var(--wine3),var(--bronze2));width:0;z-index:210}
+#skeleton{position:fixed;inset:0;background:var(--bg);z-index:320;display:grid;place-items:center;transition:opacity .45s}#skeleton.done{opacity:0;pointer-events:none}
+.skel{width:min(920px,90vw)}.skel div{border-radius:14px;background:linear-gradient(100deg,var(--cream2) 40%,var(--cream) 55%,var(--cream2) 70%);background-size:200% 100%;animation:sh 1.2s infinite;margin:14px 0}@keyframes sh{to{background-position:-200% 0}}
+header{position:sticky;top:0;z-index:130;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:14px;min-height:62px}.logo{display:flex;gap:10px;align-items:center;text-decoration:none;color:var(--ink);font-family:"Playfair Display",serif;font-size:1.18rem;font-weight:700;white-space:nowrap}
+.logo-mark{width:40px;height:40px;border-radius:12px;background:var(--wine);color:var(--cream);display:grid;place-items:center;font-size:1.1rem;box-shadow:0 5px 0 var(--bronze2);flex:none}
+.logo small{display:block;font-family:Inter,sans-serif;font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:700}
+nav.main{display:flex;gap:4px;margin-left:auto}nav.main a,nav.main button{color:var(--ink);text-decoration:none;padding:8px 11px;border-radius:999px;font-weight:600;font-size:.94rem;background:none;border:0;cursor:pointer;font-family:inherit}nav.main a:hover,nav.main button:hover,nav.main a.active{background:var(--cream2);color:var(--wine)}
+[data-theme="dark"] nav.main a:hover,[data-theme="dark"] nav.main a.active{color:var(--cream)}
+.icon-btn{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;display:grid;place-items:center;flex:none}
+.icon-btn svg{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#themeBtn svg{transition:transform .35s}#themeBtn.squash svg{transform:scale(.5,.95) rotate(-24deg)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;text-decoration:none;font-weight:800;border-radius:999px;padding:13px 24px;font-size:.98rem;transition:transform .18s,box-shadow .18s;position:relative;overflow:hidden;font-family:inherit}
+.btn-primary{background:var(--wine);color:#fff;box-shadow:var(--shadow3d)}.btn-primary:hover{transform:translateY(-2px)}.btn-primary:active{transform:translateY(3px);box-shadow:0 2px 0 #2c0711}
+.btn-bronze{background:var(--bronze2);color:#241203;box-shadow:0 6px 0 #6e4a17,0 16px 28px rgba(176,125,60,.32)}.btn-bronze:hover{transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:var(--ink);border:2px solid var(--bronze2)}.btn-ghost:hover{background:var(--cream2)}
+.btn-small{padding:9px 17px;font-size:.9rem}
+.btn .fill{position:absolute;inset:0;width:0;background:rgba(255,255,255,.28);transition:width .2s linear}
+.btn.loading{pointer-events:none}
+#searchWrap{display:flex;align-items:center;gap:6px}#searchWrap input{width:0;opacity:0;border:1px solid var(--line);border-radius:999px;padding:9px 0;background:var(--surface);color:var(--ink);transition:width .35s,opacity .3s,padding .35s;font-family:inherit}
+#searchWrap.open input{width:min(210px,42vw);opacity:1;padding:9px 14px}
+#mega{position:absolute;left:0;right:0;top:100%;background:var(--surface);border-bottom:1px solid var(--line);box-shadow:var(--shadow);padding:26px 0 30px;opacity:0;transform:translateY(-8px);pointer-events:none;transition:.28s}
+#mega.open{opacity:1;transform:none;pointer-events:auto}
+.mega-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr 1.1fr;gap:28px}.mega-grid h3{font-size:1rem;margin-bottom:10px}
+.mega-grid a{display:block;color:var(--muted);text-decoration:none;padding:5px 0;font-weight:500}.mega-grid a:hover{color:var(--bronze)}
+.mega-feature{border-radius:16px;overflow:hidden;position:relative;min-height:170px}.mega-feature img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mega-feature span{position:absolute;left:14px;bottom:12px;color:#fff;font-weight:800;text-shadow:0 2px 10px rgba(0,0,0,.6)}
+#drawer{display:none;background:var(--surface);border-bottom:1px solid var(--line);padding:12px var(--gutter) 18px}
+#drawer.open{display:block}#drawer a{display:block;padding:11px 4px;color:var(--ink);text-decoration:none;font-weight:700;border-bottom:1px solid var(--line)}
+#burger{display:none}
+.page{display:none}.page.active{display:block;animation:fade .45s ease}@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+section.block{padding:var(--space) 0}.eyebrow{letter-spacing:.2em;text-transform:uppercase;font-size:.74rem;font-weight:800;color:var(--bronze);margin-bottom:10px}
+.lead{color:var(--muted);max-width:640px;font-size:1.05rem}
+.crumbs{display:flex;gap:8px;align-items:center;color:var(--muted);font-size:.9rem;padding:20px 0 4px;flex-wrap:wrap}.crumbs a{color:var(--bronze);text-decoration:none}.crumbs b{color:var(--ink)}
+/* Hero */
+.hero{position:relative;padding:clamp(20px,3.5vh,40px) 0 clamp(26px,4vh,44px);overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(720px 420px at 88% -10%,rgba(176,125,60,.30),transparent 62%),radial-gradient(640px 460px at -8% 110%,rgba(92,17,34,.20),transparent 60%);pointer-events:none}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(22px,4vw,52px);align-items:center}
+.hero h1 em{color:var(--wine3);font-style:normal}[data-theme="dark"] .hero h1 em{color:var(--bronze)}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0 16px}
+.hero-points{display:flex;gap:18px;flex-wrap:wrap;color:var(--muted);font-weight:600;font-size:.92rem}
+.hero-points span{display:inline-flex;gap:7px;align-items:center}.hero-points svg{width:17px;height:17px;stroke:var(--bronze);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.hero-visual{position:relative;min-height:340px;perspective:1100px}
+.hero-main{position:absolute;inset:0 8% 12% 0;border-radius:26px;overflow:hidden;box-shadow:var(--shadow);transform:rotate(-1.4deg)}
+.hero-main img,.hero-sub img{width:100%;height:100%;object-fit:cover}
+.hero-sub{position:absolute;right:0;bottom:0;width:46%;height:52%;border-radius:22px;overflow:hidden;border:6px solid var(--bg);box-shadow:var(--shadow);transform:rotate(2deg)}
+.glass-card{position:absolute;left:-6px;bottom:6%;background:color-mix(in srgb,var(--surface) 82%,transparent);backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:16px;padding:12px 16px;box-shadow:var(--shadow);font-weight:700}
+.glass-card small{display:block;color:var(--muted);font-weight:600}.glass-card .stars{color:var(--bronze2);letter-spacing:2px}
+.bookbar{position:relative;margin-top:clamp(18px,3vh,30px);background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);padding:16px;display:grid;grid-template-columns:1.2fr 1fr 1fr .9fr auto;gap:12px;align-items:end}
+.field label{display:block;font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.field input,.field select,.field textarea{width:100%;border:1.5px solid var(--line);border-radius:12px;padding:11px 13px;background:var(--bg);color:var(--ink);font-family:inherit;font-size:.98rem}
+.field input.err,.field select.err{border-color:#b3261e;outline:2px solid rgba(179,38,30,.25)}
+.field .msg{display:none;color:#b3261e;font-size:.82rem;font-weight:600;margin-top:4px}.field .msg.show{display:block}
+[data-theme="dark"] .field .msg{color:#ffb4ab}
+/* Marquee + counters */
+.marquee{background:var(--wine);color:var(--cream);overflow:hidden;padding:13px 0;transform:rotate(-.6deg) scale(1.02)}
+.marquee-track{display:flex;gap:44px;width:max-content;animation:mq 30s linear infinite;font-family:"Playfair Display",serif;font-size:1.05rem;white-space:nowrap}
+.marquee-track span{display:inline-flex;gap:44px;align-items:center}.marquee i{color:var(--bronze2);font-style:normal}
+@keyframes mq{to{transform:translateX(-50%)}}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.counter{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px;text-align:center;box-shadow:0 10px 26px rgba(63,11,24,.08)}
+.counter b{font-family:"Playfair Display",serif;font-size:clamp(1.7rem,3vw,2.4rem);color:var(--wine3);display:block}[data-theme="dark"] .counter b{color:var(--bronze)}
+.counter span{color:var(--muted);font-weight:600;font-size:.92rem}
+/* Room cards + rails */
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:min(340px,84vw);gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 4px 20px;scrollbar-width:thin;cursor:grab}
+.rail.dragging{cursor:grabbing;scroll-snap-type:none}
+.room-card{background:var(--surface);border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 14px 34px rgba(63,11,24,.10);scroll-snap-align:start;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;transform-style:preserve-3d;will-change:transform}
+.room-card:hover{box-shadow:var(--shadow)}
+.room-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:linear-gradient(135deg,var(--wine),var(--bronze2))}
+.room-media img{width:100%;height:100%;object-fit:cover;transition:transform .6s}.room-card:hover .room-media img{transform:scale(1.06)}
+.room-price{position:absolute;left:14px;bottom:12px;background:rgba(44,7,17,.86);color:var(--cream);border-radius:12px;padding:7px 12px;font-weight:800;backdrop-filter:blur(6px)}
+.room-price small{font-weight:600;color:var(--cream2)}
+.heart{position:absolute;top:12px;right:12px;width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,253,248,.92);cursor:pointer;display:grid;place-items:center;box-shadow:0 6px 16px rgba(0,0,0,.22)}
+.heart svg{width:20px;height:20px;fill:none;stroke:var(--wine);stroke-width:2;transition:.25s}
+.heart.on svg{fill:var(--wine3);stroke:var(--wine3);animation:pop .45s cubic-bezier(.2,2.4,.4,1)}
+@keyframes pop{0%{transform:scale(.4)}55%{transform:scale(1.45,.8)}100%{transform:scale(1)}}
+.room-body{padding:18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.room-body p{color:var(--muted);margin:0;font-size:.95rem}
+.room-meta{display:flex;gap:14px;flex-wrap:wrap;color:var(--muted);font-size:.88rem;font-weight:600}
+.room-meta span{display:inline-flex;gap:6px;align-items:center}.room-meta svg{width:16px;height:16px;stroke:var(--bronze);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.room-actions{display:flex;gap:10px;margin-top:auto;padding-top:8px}.room-actions .btn{flex:1}
+.grid-rooms{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.tabs{position:relative;display:inline-flex;gap:4px;background:var(--cream2);border-radius:999px;padding:5px;flex-wrap:wrap;margin:8px 0 26px}
+.tabs button{position:relative;z-index:1;border:0;background:none;padding:9px 18px;border-radius:999px;font-weight:700;color:var(--muted);cursor:pointer;font-family:inherit;transition:color .25s}
+.tabs button.on{color:#fff}[data-theme="dark"] .tabs button.on{color:var(--cream)}
+#tabPill{position:absolute;top:5px;bottom:5px;border-radius:999px;background:var(--wine);transition:left .38s cubic-bezier(.3,1.4,.4,1),width .38s cubic-bezier(.3,1.4,.4,1);z-index:0}
+.empty{display:none;text-align:center;padding:52px 20px;border:2px dashed var(--line);border-radius:22px;color:var(--muted)}
+.empty.show{display:block}.empty h3{color:var(--ink)}
+/* Bento amenities */
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:168px;gap:16px}
+.bento-item{position:relative;border-radius:22px;overflow:hidden;background:linear-gradient(135deg,var(--wine2),var(--wine3));color:var(--cream);box-shadow:0 14px 30px rgba(63,11,24,.14)}
+.bento-item img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}.bento-item:hover img{transform:scale(1.07)}
+.bento-item .cap{position:absolute;inset:auto 0 0 0;padding:34px 18px 15px;background:linear-gradient(transparent,rgba(35,5,13,.88))}
+.bento-item h3{color:#fff;margin:0 0 2px}.bento-item p{margin:0;color:var(--cream2);font-size:.9rem}
+.bento-big{grid-column:span 2;grid-row:span 2}.bento-wide{grid-column:span 2}
+.bento-solid{padding:22px;display:flex;flex-direction:column;justify-content:flex-end}
+.bento-solid svg{width:30px;height:30px;stroke:var(--bronze2);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-bottom:auto}
+.bento-solid h3{color:var(--cream)}.bento-solid p{color:var(--cream2);margin:0;font-size:.92rem}
+/* Offers */
+.offer-wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,54px);align-items:center}
+.countdown{display:flex;gap:12px;margin:20px 0 24px}
+.countdown div{background:var(--wine);color:var(--cream);border-radius:16px;min-width:76px;padding:12px 8px;text-align:center;box-shadow:0 6px 0 #2c0711}
+.countdown b{font-family:"Playfair Display",serif;font-size:1.7rem;display:block;line-height:1.1}
+.countdown span{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--cream2);font-weight:700}
+.fan{position:relative;height:360px;perspective:1000px}
+.fan-card{position:absolute;inset:0 auto 0 50%;width:min(300px,78vw);margin-left:min(-150px,-39vw);border-radius:24px;overflow:hidden;box-shadow:var(--shadow);transition:transform .55s cubic-bezier(.25,1.3,.4,1);cursor:pointer;border:0;padding:0;text-align:left;font-family:inherit}
+.fan-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.fan-card .cap{position:absolute;inset:auto 0 0 0;padding:44px 20px 18px;background:linear-gradient(transparent,rgba(35,5,13,.92));color:#fff}
+.fan-card h3{color:#fff;margin:0}.fan-card p{margin:2px 0 0;color:var(--cream2);font-size:.92rem}
+.fan-card:nth-child(1){transform:rotate(-7deg) translateX(-58px)}.fan-card:nth-child(2){transform:rotate(0) translateY(-8px);z-index:2}.fan-card:nth-child(3){transform:rotate(7deg) translateX(58px)}
+.fan:hover .fan-card:nth-child(1),.fan.open .fan-card:nth-child(1){transform:rotate(-11deg) translateX(-118px)}
+.fan:hover .fan-card:nth-child(3),.fan.open .fan-card:nth-child(3){transform:rotate(11deg) translateX(118px)}
+/* Testimonials */
+.tst{position:relative;max-width:820px;margin:auto;text-align:center}
+.tst-viewport{overflow:hidden;border-radius:26px}
+.tst-track{display:flex;transition:transform .6s cubic-bezier(.3,1,.3,1)}
+.tst-slide{min-width:100%;background:var(--surface);border:1px solid var(--line);padding:clamp(28px,4vw,46px);scroll-snap-align:center}
+.tst-slide blockquote{font-family:"Playfair Display",serif;font-size:clamp(1.15rem,2.2vw,1.5rem);line-height:1.45;margin:14px 0 20px}
+.avatar{width:64px;height:64px;border-radius:50%;object-fit:cover;margin:auto;border:3px solid var(--bronze2)}
+.tst-slide .stars{color:var(--bronze2);letter-spacing:3px;font-size:1.05rem}
+.tst-slide cite{font-style:normal;font-weight:800;display:block}.tst-slide small{color:var(--muted)}
+.tst-nav{display:flex;justify-content:center;gap:10px;margin-top:18px;align-items:center}
+.dot{width:11px;height:11px;border-radius:50%;border:0;background:var(--cream2);cursor:pointer;padding:0;transition:.3s}
+.dot.on{background:var(--wine3);transform:scale(1.35)}
+/* Gallery + lightbox */
+.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.g-item{border:0;padding:0;border-radius:18px;overflow:hidden;cursor:pointer;position:relative;aspect-ratio:4/3;background:linear-gradient(135deg,var(--wine),var(--bronze2));font-family:inherit}
+.g-item img{width:100%;height:100%;object-fit:cover;transition:transform .55s}.g-item:hover img{transform:scale(1.08)}
+.g-item span{position:absolute;left:12px;bottom:10px;color:#fff;font-weight:700;text-shadow:0 2px 10px rgba(0,0,0,.65);font-size:.92rem}
+.g-item.tall{grid-row:span 2;aspect-ratio:auto}
+#lightbox{position:fixed;inset:0;background:rgba(28,5,12,.94);z-index:260;display:none;place-items:center;padding:20px}
+#lightbox.open{display:grid}
+#lbImg{max-width:min(1020px,94vw);max-height:78vh;border-radius:18px;box-shadow:0 30px 80px rgba(0,0,0,.5);touch-action:pan-y}
+#lbCap{color:var(--cream);text-align:center;margin-top:14px;font-weight:700}
+.lb-btn{position:absolute;top:50%;transform:translateY(-50%);width:50px;height:50px;border-radius:50%;border:1px solid rgba(246,236,220,.4);background:rgba(92,17,34,.8);color:#fff;font-size:1.3rem;cursor:pointer}
+#lbPrev{left:16px}#lbNext{right:16px}#lbClose{position:absolute;top:16px;right:16px;transform:none}
+/* Booking */
+.book-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:26px;align-items:start}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:clamp(20px,3vw,32px);box-shadow:0 14px 34px rgba(63,11,24,.09)}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.form-grid .full{grid-column:1/-1}
+.check{display:flex;gap:11px;align-items:flex-start;cursor:pointer;font-weight:600}
+.check input{appearance:none;width:24px;height:24px;border:2px solid var(--bronze2);border-radius:8px;flex:none;cursor:pointer;display:grid;place-items:center;margin:1px 0 0;background:var(--bg);transition:.2s}
+.check input:checked{background:var(--wine);border-color:var(--wine)}
+.check input:checked::after{content:"";width:11px;height:6px;border-left:3px solid #fff;border-bottom:3px solid #fff;transform:rotate(-45deg) translateY(-1px)}
+.hp{position:absolute;left:-9999px;opacity:0;height:0}
+.summary-row{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed var(--line);color:var(--muted);font-weight:600}
+.summary-row.total{border-bottom:0;color:var(--ink);font-size:1.12rem;font-weight:800}
+.summary-img{border-radius:16px;aspect-ratio:16/9;object-fit:cover;width:100%;margin-bottom:16px;background:linear-gradient(135deg,var(--wine),var(--bronze2))}
+.booking-item{display:flex;gap:16px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:16px;margin-bottom:14px;flex-wrap:wrap}
+.booking-item img{width:96px;height:70px;object-fit:cover;border-radius:12px}
+.booking-item .grow{flex:1;min-width:200px}.booking-item h3{margin:0 0 2px}.booking-item p{margin:0;color:var(--muted);font-size:.92rem}
+.hold-btn{position:relative;overflow:hidden;border:2px solid #b3261e;color:#b3261e;background:transparent;border-radius:999px;padding:10px 18px;font-weight:800;cursor:pointer;font-family:inherit;user-select:none;-webkit-user-select:none;touch-action:none}
+.hold-btn .hold-fill{position:absolute;inset:0;width:0;background:rgba(179,38,30,.16)}
+.hold-btn span{position:relative}
+/* FAQ */
+.faq-search{max-width:560px;margin-bottom:24px}
+.acc{border:1px solid var(--line);border-radius:16px;background:var(--surface);margin-bottom:12px;overflow:hidden}
+.acc button{width:100%;display:flex;justify-content:space-between;gap:14px;align-items:center;background:none;border:0;padding:18px 20px;font-weight:800;color:var(--ink);cursor:pointer;text-align:left;font-family:inherit;font-size:1rem}
+.acc .chev{transition:transform .3s;color:var(--bronze);flex:none}.acc.open .chev{transform:rotate(180deg)}
+.acc-body{max-height:0;overflow:hidden;transition:max-height .4s ease}.acc-body p{padding:0 20px 18px;color:var(--muted);margin:0}
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+.contact-card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:24px}
+.contact-card svg{width:28px;height:28px;stroke:var(--bronze);fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.contact-card p{color:var(--muted);margin:0}
+/* CTA + footer */
+.cta-banner{position:relative;border-radius:28px;overflow:hidden;padding:clamp(34px,5vw,58px);color:#fff;background:linear-gradient(120deg,var(--wine2),var(--wine3) 55%,#8a5a1f)}
+.cta-banner h2{color:#fff}.cta-banner p{color:var(--cream2);max-width:560px}
+footer{background:var(--wine2);color:var(--cream2);margin-top:var(--space);padding:56px 0 0}
+[data-theme="dark"] footer{background:#14060b}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:34px;padding-bottom:40px}
+footer h3{color:var(--cream);font-size:1.05rem}footer a{color:var(--cream2);text-decoration:none;display:block;padding:4px 0;font-weight:500}footer a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(246,236,220,.18);padding:18px 0;display:flex;gap:14px;flex-wrap:wrap;justify-content:space-between;font-size:.9rem}
+/* Floating UI */
+#stickyBook{position:fixed;left:16px;bottom:18px;z-index:150;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:999px;padding:8px 8px 8px 18px;display:flex;gap:12px;align-items:center;font-weight:800;transform:translateY(140%);transition:transform .4s,bottom .3s}
+#stickyBook.show{transform:none}body.cookie-on #stickyBook{bottom:86px}
+#stickyBook small{display:block;color:var(--muted);font-weight:600;font-size:.78rem}
+#radial{position:fixed;right:18px;bottom:18px;z-index:170;display:grid;justify-items:center;gap:10px}
+body.cookie-on #radial{bottom:86px}
+#radialBtn{width:58px;height:58px;border-radius:50%;border:0;background:var(--wine);color:#fff;font-size:1.7rem;cursor:pointer;box-shadow:var(--shadow3d);transition:transform .35s;line-height:1}
+#radial.open #radialBtn{transform:rotate(45deg)}
+.radial-item{display:flex;align-items:center;gap:9px;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:9px 16px 9px 11px;font-weight:800;text-decoration:none;box-shadow:var(--shadow);opacity:0;transform:translateY(14px) scale(.85);pointer-events:none;transition:.32s;font-size:.92rem}
+.radial-item svg{width:19px;height:19px;stroke:var(--bronze);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#radial.open .radial-item{opacity:1;transform:none;pointer-events:auto}
+#radial.open .radial-item:nth-child(1){transition-delay:.12s}#radial.open .radial-item:nth-child(2){transition-delay:.06s}
+#cookie{position:fixed;left:0;right:0;bottom:0;z-index:160;background:var(--wine2);color:var(--cream);padding:12px 104px 12px var(--gutter);display:none;gap:16px;align-items:center;flex-wrap:wrap;font-size:.92rem}
+#cookie.show{display:flex}#cookie p{margin:0;flex:1;min-width:220px}#cookie a{color:var(--bronze2)}
+#cookie .btn{padding:9px 18px}
+#toasts{position:fixed;right:18px;top:78px;z-index:280;display:grid;gap:10px;justify-items:end}
+.toast{background:var(--wine2);color:var(--cream);border-left:5px solid var(--bronze2);border-radius:14px;padding:13px 18px;box-shadow:var(--shadow);font-weight:700;max-width:min(360px,88vw);animation:tin .4s cubic-bezier(.25,1.4,.4,1)}
+@keyframes tin{from{opacity:0;transform:translateX(40px)}to{opacity:1;transform:none}}
+.toast.out{opacity:0;transform:translateX(40px);transition:.35s}
+#toTop{position:fixed;right:24px;bottom:92px;z-index:149;width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;display:grid;place-items:center;opacity:0;pointer-events:none;transition:.3s;box-shadow:var(--shadow)}
+body.cookie-on #toTop{bottom:160px}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop svg.ring{position:absolute;inset:0;transform:rotate(-90deg)}#toTop .ring circle{fill:none;stroke:var(--bronze2);stroke-width:3}
+#toTop .arrow{font-size:1.05rem;font-weight:800}
+/* Room modal */
+#roomModal{position:fixed;inset:0;background:rgba(28,5,12,.72);z-index:250;display:none;place-items:center;padding:18px;backdrop-filter:blur(5px)}
+#roomModal.open{display:grid}
+.modal-card{background:var(--surface);border-radius:26px;max-width:860px;width:100%;max-height:92vh;overflow:auto;display:grid;grid-template-columns:1fr 1fr;animation:fade .35s}
+.modal-card img{width:100%;height:100%;object-fit:cover;min-height:300px}
+.modal-body{padding:28px}.modal-body ul{margin:0 0 18px;padding-left:19px;color:var(--muted)}
+.modal-close{position:absolute}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}.reveal.in{opacity:1;transform:none}
+@media(max-width:1020px){.grid-rooms{grid-template-columns:repeat(2,1fr)}.bento{grid-template-columns:repeat(2,1fr)}.gallery-grid{grid-template-columns:repeat(3,1fr)}.mega-grid{grid-template-columns:1fr 1fr}.foot-grid{grid-template-columns:1fr 1fr}.bookbar{grid-template-columns:1fr 1fr}.offer-wrap,.book-grid{grid-template-columns:1fr}}
+@media(max-width:820px){nav.main{display:none}#burger{display:grid}.hero-grid{grid-template-columns:1fr}.hero-visual{min-height:280px}.counters{grid-template-columns:repeat(2,1fr)}.contact-grid{grid-template-columns:1fr}.modal-card{grid-template-columns:1fr}.modal-card img{max-height:260px}}
+@media(max-width:560px){.grid-rooms,.gallery-grid{grid-template-columns:1fr}.bento{grid-template-columns:1fr;grid-auto-rows:190px}.bento-big,.bento-wide{grid-column:span 1;grid-row:span 1}.form-grid,.bookbar{grid-template-columns:1fr}.logo small{display:none}.logo{font-size:1rem}#stickyBook small{display:none}.countdown div{min-width:64px}.fan{height:330px}.g-item.tall{grid-row:span 1;aspect-ratio:4/3}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+<div id="skeleton" aria-hidden="true"><div class="skel"><div style="height:54px"></div><div style="height:230px"></div><div style="height:90px"></div><div style="height:90px"></div></div></div>
+<a class="skip" href="#main">Skip to main content</a>
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#home" data-nav="home"><span class="logo-mark" aria-hidden="true">A</span><span>The Amber Pearl<small>Hotel &amp; Suites · Lahore</small></span></a>
+    <nav class="main" aria-label="Main navigation">
+      <a href="#home" data-nav="home" class="active">Home</a>
+      <a href="#rooms" data-nav="rooms">Rooms</a>
+      <button type="button" id="megaBtn" aria-expanded="false" aria-haspopup="true">Explore ▾</button>
+      <a href="#gallery" data-nav="gallery">Gallery</a>
+      <a href="#faq" data-nav="faq">FAQ</a>
+    </nav>
+    <div id="searchWrap">
+      <input id="topSearch" type="search" placeholder="Search rooms…" aria-label="Search rooms">
+      <button class="icon-btn" id="searchBtn" type="button" aria-label="Open room search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+    </div>
+    <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch colour theme"><svg viewBox="0 0 24 24"><path d="M20 13.5A8.5 8.5 0 1 1 10.5 4a7 7 0 0 0 9.5 9.5Z"/></svg></button>
+    <a class="btn btn-primary btn-small" href="#book" data-nav="book">Book a Room</a>
+    <button class="icon-btn" id="burger" type="button" aria-label="Open menu" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+  <div id="mega" role="menu" aria-label="Explore menu">
+    <div class="wrap mega-grid">
+      <div class="mega-feature"><img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&q=80&auto=format&fit=crop" alt="Hotel pool and palm trees at dusk" loading="lazy" onerror="this.style.display='none'"><span>Stay, dine and unwind</span></div>
+      <div><h3>Rooms &amp; Suites</h3>
+        <a href="#rooms" data-nav="rooms" data-filter="deluxe">Deluxe Rooms</a>
+        <a href="#rooms" data-nav="rooms" data-filter="executive">Executive Rooms</a>
+        <a href="#rooms" data-nav="rooms" data-filter="suite">Suites</a>
+        <a href="#rooms" data-nav="rooms" data-filter="family">Family Rooms</a>
+        <a href="#rooms" data-nav="rooms" data-filter="fav">Your Favourites</a>
+      </div>
+      <div><h3>Hotel</h3>
+        <a href="#home" data-nav="home" data-scroll="amenities">Amenities</a>
+        <a href="#home" data-nav="home" data-scroll="offers">Special Offers</a>
+        <a href="#home" data-nav="home" data-scroll="reviews">Guest Reviews</a>
+        <a href="#gallery" data-nav="gallery">Photo Gallery</a>
+        <a href="#faq" data-nav="faq">Questions &amp; Answers</a>
+      </div>
+      <div><h3>Plan Your Stay</h3>
+        <a href="#book" data-nav="book">Book Online</a>
+        <a href="tel:+923001234567">Call 0300-1234567</a>
+        <a href="https://wa.me/923001234567?text=Hello%2C%20I%20would%20like%20to%20ask%20about%20a%20room%20at%20The%20Amber%20Pearl%20Hotel." target="_blank" rel="noopener">WhatsApp the Hotel</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms and Conditions</a>
+      </div>
+    </div>
+  </div>
+  <div id="drawer">
+    <a href="#home" data-nav="home">Home</a><a href="#rooms" data-nav="rooms">Rooms &amp; Suites</a>
+    <a href="#gallery" data-nav="gallery">Gallery</a><a href="#faq" data-nav="faq">FAQ</a>
+    <a href="#book" data-nav="book">Book a Room</a><a href="tel:+923001234567">Call 0300-1234567</a>
+  </div>
+</header>
+
+<main id="main">
+<!-- ================= HOME ================= -->
+<section class="page active" id="page-home">
+  <div class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow">Gulberg, Lahore · Sample Demo Hotel</p>
+          <h1>A calm, comfortable stay in the <em>heart of Lahore</em></h1>
+          <p class="lead">Deluxe rooms, executive rooms and family suites with clear prices per night, a pool, spa and restaurant — and booking that takes less than a minute.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary magnetic" href="#book" data-nav="book">Book Your Stay</a>
+            <a class="btn btn-ghost" href="#rooms" data-nav="rooms">View Rooms &amp; Prices</a>
+          </div>
+          <div class="hero-points">
+            <span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Free cancellation up to 24 hours</span>
+            <span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Breakfast available</span>
+            <span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Free parking &amp; Wi-Fi</span>
+          </div>
+        </div>
+        <div class="hero-visual" id="heroVisual">
+          <div class="hero-main" data-depth="8"><img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1200&q=80&auto=format&fit=crop" alt="The Amber Pearl hotel pool with palm trees and loungers" onerror="this.parentNode.style.background='linear-gradient(135deg,#5c1122,#b07d3c)';this.remove()"></div>
+          <div class="hero-sub" data-depth="18"><img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=800&q=80&auto=format&fit=crop" alt="Bright hotel bedroom with a king bed and city view" loading="lazy" onerror="this.remove()"></div>
+          <div class="glass-card" data-depth="26"><span class="stars" aria-hidden="true">★★★★★</span> 4.9 guest rating<small>From 1,280 sample reviews</small></div>
+        </div>
+      </div>
+      <form class="bookbar" id="quickBook" novalidate>
+        <div class="field"><label for="qRoom">Room type</label><select id="qRoom"></select></div>
+        <div class="field"><label for="qIn">Check-in</label><input id="qIn" type="date" required></div>
+        <div class="field"><label for="qOut">Check-out</label><input id="qOut" type="date" required></div>
+        <div class="field"><label for="qGuests">Guests</label><select id="qGuests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></div>
+        <button class="btn btn-bronze" type="submit">Check Price</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marqueeTrack"></div></div>
+
+  <section class="block" style="padding-bottom:0">
+    <div class="wrap">
+      <div class="counters reveal">
+        <div class="counter"><b><span data-count="120">0</span>+</b><span>Rooms &amp; suites</span></div>
+        <div class="counter"><b><span data-count="15">0</span></b><span>Years of hospitality</span></div>
+        <div class="counter"><b><span data-count="98000">0</span>+</b><span>Guests welcomed</span></div>
+        <div class="counter"><b><span data-count="49" data-decimal="1">0</span></b><span>Average guest rating</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <p class="eyebrow">Rooms &amp; Suites</p>
+      <h2>Featured rooms, clear prices</h2>
+      <p class="lead">Every price is per night in PKR, with taxes shown before you confirm. Drag or swipe to explore, tap the heart to save a favourite.</p>
+      <div class="rail" id="featuredRail" aria-label="Featured rooms"></div>
+      <a class="btn btn-ghost" href="#rooms" data-nav="rooms">See All Rooms</a>
+    </div>
+  </section>
+
+  <section class="block" id="amenities" style="padding-top:0">
+    <div class="wrap">
+      <p class="eyebrow">Amenities</p>
+      <h2>Everything you need, under one roof</h2>
+      <div class="bento reveal">
+        <div class="bento-item bento-big"><img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1100&q=80&auto=format&fit=crop" alt="Outdoor swimming pool with sun loungers" loading="lazy" onerror="this.remove()"><div class="cap"><h3>Outdoor Pool</h3><p>Open 6 AM to 10 PM, towels included.</p></div></div>
+        <div class="bento-item bento-wide"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1100&q=80&auto=format&fit=crop" alt="Elegant hotel restaurant with set tables" loading="lazy" onerror="this.remove()"><div class="cap"><h3>The Pearl Restaurant</h3><p>Breakfast, lunch and dinner, 6:30 AM to 11 PM.</p></div></div>
+        <div class="bento-item"><img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=800&q=80&auto=format&fit=crop" alt="Spa treatment room with towels and candles" loading="lazy" onerror="this.remove()"><div class="cap"><h3>Spa &amp; Sauna</h3><p>Massage and steam rooms.</p></div></div>
+        <div class="bento-item"><img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&q=80&auto=format&fit=crop" alt="Hotel fitness centre with exercise equipment" loading="lazy" onerror="this.remove()"><div class="cap"><h3>Fitness Centre</h3><p>Open around the clock.</p></div></div>
+        <div class="bento-item bento-solid"><svg viewBox="0 0 24 24"><path d="M5 12a10 10 0 0 1 14 0M8.5 15.5a5 5 0 0 1 7 0"/><circle cx="12" cy="19" r="1" fill="currentColor"/></svg><h3>Fast Wi-Fi</h3><p>Free high-speed internet in every room and the lobby.</p></div>
+        <div class="bento-item bento-solid"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18M7 15h4"/></svg><h3>Business Lounge</h3><p>Meeting rooms, printing and quiet work desks.</p></div>
+        <div class="bento-item bento-wide"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1100&q=80&auto=format&fit=crop" alt="Banquet hall arranged for an event" loading="lazy" onerror="this.remove()"><div class="cap"><h3>Banquet &amp; Events</h3><p>Weddings and conferences for up to 400 guests.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="offers" style="padding-top:0">
+    <div class="wrap offer-wrap">
+      <div class="reveal">
+        <p class="eyebrow">Special Offer</p>
+        <h2>Weekend Escape — 25% off suites</h2>
+        <p class="lead">Book a suite for Friday to Sunday and save 25%, with late check-out and breakfast for two included. The offer ends soon:</p>
+        <div class="countdown" role="timer" aria-label="Offer countdown">
+          <div><b id="cdD">0</b><span>Days</span></div>
+          <div><b id="cdH">0</b><span>Hours</span></div>
+          <div><b id="cdM">0</b><span>Minutes</span></div>
+          <div><b id="cdS">0</b><span>Seconds</span></div>
+        </div>
+        <button class="btn btn-primary magnetic" type="button" data-offer-book>Claim This Offer</button>
+      </div>
+      <div class="fan" id="fanCards" aria-label="Current hotel offers"></div>
+    </div>
+  </section>
+
+  <section class="block" id="reviews" style="padding-top:0">
+    <div class="wrap">
+      <p class="eyebrow" style="text-align:center">Guest Reviews</p>
+      <h2 style="text-align:center">What guests say about us</h2>
+      <div class="tst" id="tstBox">
+        <div class="tst-viewport"><div class="tst-track" id="tstTrack"></div></div>
+        <div class="tst-nav">
+          <button class="icon-btn" id="tstPrev" type="button" aria-label="Previous review">‹</button>
+          <span id="tstDots"></span>
+          <button class="icon-btn" id="tstNext" type="button" aria-label="Next review">›</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="recentSection" style="padding-top:0;display:none">
+    <div class="wrap">
+      <p class="eyebrow">Recently Viewed</p>
+      <h2>Rooms you looked at</h2>
+      <div class="rail" id="recentRail" aria-label="Recently viewed rooms"></div>
+    </div>
+  </section>
+
+  <section class="block" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta-banner reveal">
+        <h2>Ready for a restful stay?</h2>
+        <p>Choose your dates, see the full price with taxes, and confirm in under a minute. Pay at the hotel or message us on WhatsApp.</p>
+        <a class="btn btn-bronze magnetic" href="#book" data-nav="book">Book a Room Now</a>
+      </div>
+    </div>
+  </section>
+</section>
+
+<!-- ================= ROOMS ================= -->
+<section class="page" id="page-rooms">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="#home" data-nav="home">Home</a> › <b>Rooms &amp; Suites</b></nav>
+    <p class="eyebrow">Rooms &amp; Suites</p>
+    <h1 style="font-size:clamp(1.9rem,3.6vw,2.9rem)">Choose your room</h1>
+    <p class="lead">Clear PKR prices per night. Filter by room type, save favourites with the heart, and open any room for full details.</p>
+    <div class="tabs" id="roomTabs" role="tablist" aria-label="Filter rooms">
+      <span id="tabPill" aria-hidden="true"></span>
+      <button type="button" role="tab" data-filter="all" class="on">All Rooms</button>
+      <button type="button" role="tab" data-filter="deluxe">Deluxe</button>
+      <button type="button" role="tab" data-filter="executive">Executive</button>
+      <button type="button" role="tab" data-filter="suite">Suites</button>
+      <button type="button" role="tab" data-filter="family">Family</button>
+      <button type="button" role="tab" data-filter="fav">Favourites</button>
+    </div>
+    <p id="roomCount" style="color:var(--muted);font-weight:600"></p>
+    <div class="grid-rooms" id="roomGrid"></div>
+    <div class="empty" id="roomEmpty">
+      <h3>No rooms match your search</h3>
+      <p>Try a different room type, or clear the search to see every room again.</p>
+      <button class="btn btn-ghost btn-small" type="button" id="clearRoomSearch">Clear Search &amp; Filters</button>
+    </div>
+  </div>
+  <div style="height:60px"></div>
+</section>
+
+<!-- ================= GALLERY ================= -->
+<section class="page" id="page-gallery">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="#home" data-nav="home">Home</a> › <b>Gallery</b></nav>
+    <p class="eyebrow">Gallery</p>
+    <h1 style="font-size:clamp(1.9rem,3.6vw,2.9rem)">Inside The Amber Pearl</h1>
+    <p class="lead">Tap any photo to view it full screen. Swipe, drag or use the arrow keys to move through the gallery.</p>
+    <div class="gallery-grid" id="galleryGrid"></div>
+  </div>
+  <div style="height:60px"></div>
+</section>
+
+<!-- ================= BOOK ================= -->
+<section class="page" id="page-book">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="#home" data-nav="home">Home</a> › <a href="#rooms" data-nav="rooms">Rooms</a> › <b>Book</b></nav>
+    <p class="eyebrow">Online Booking</p>
+    <h1 style="font-size:clamp(1.9rem,3.6vw,2.9rem)">Book your stay</h1>
+    <p class="lead">Pick your room and dates — the total updates instantly. This demo saves your booking on this device only; no payment is taken.</p>
+    <div class="book-grid">
+      <form class="card" id="bookForm" novalidate>
+        <div class="form-grid">
+          <div class="field full"><label for="bkRoom">Room</label><select id="bkRoom"></select></div>
+          <div class="field"><label for="bkIn">Check-in date</label><input id="bkIn" type="date" required><span class="msg" id="msgIn">Please choose a check-in date from today onwards.</span></div>
+          <div class="field"><label for="bkOut">Check-out date</label><input id="bkOut" type="date" required><span class="msg" id="msgOut">Check-out must be after check-in.</span></div>
+          <div class="field"><label for="bkGuests">Guests</label><select id="bkGuests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></div>
+          <div class="field"><label for="bkName">Full name</label><input id="bkName" type="text" autocomplete="name" placeholder="Your name" required><span class="msg" id="msgName">Please enter your full name.</span></div>
+          <div class="field"><label for="bkPhone">Mobile number</label><input id="bkPhone" type="tel" autocomplete="tel" placeholder="0300-1234567" required><span class="msg" id="msgPhone">Please enter a valid mobile number.</span></div>
+          <div class="field"><label for="bkEmail">Email (optional)</label><input id="bkEmail" type="email" autocomplete="email" placeholder="you@example.com"><span class="msg" id="msgEmail">That email does not look correct.</span></div>
+          <div class="field full"><label for="bkNote">Special requests (optional)</label><textarea id="bkNote" rows="3" placeholder="Early check-in, high floor, extra bed…"></textarea></div>
+          <label class="check full"><input type="checkbox" id="bkBreakfast"><span>Add breakfast for all guests — PKR 1,800 per guest, per night</span></label>
+          <label class="check full"><input type="checkbox" id="bkConsent"><span>I agree to the <a href="terms.html">Terms and Conditions</a> and <a href="privacy.html">Privacy Policy</a>.</span></label>
+          <span class="msg full" id="msgConsent" style="color:#b3261e;font-weight:600;display:none">Please accept the terms to continue.</span>
+          <input class="hp" id="bkWebsite" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+        </div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:22px">
+          <button class="btn btn-primary magnetic" id="bkSubmit" type="submit"><span class="fill"></span><span class="btn-label">Confirm Booking</span></button>
+          <button class="btn btn-ghost" id="waBook" type="button">Book on WhatsApp Instead</button>
+        </div>
+      </form>
+      <aside class="card" aria-label="Booking summary">
+        <img class="summary-img" id="sumImg" src="" alt="Selected room photo">
+        <h3 id="sumRoom">Room</h3>
+        <div class="summary-row"><span>Check-in</span><b id="sumIn">—</b></div>
+        <div class="summary-row"><span>Check-out</span><b id="sumOut">—</b></div>
+        <div class="summary-row"><span>Nights</span><b id="sumNights">—</b></div>
+        <div class="summary-row"><span>Guests</span><b id="sumGuests">—</b></div>
+        <div class="summary-row"><span id="sumRateLabel">Room charge</span><b id="sumRate">—</b></div>
+        <div class="summary-row" id="sumBreakfastRow" style="display:none"><span>Breakfast</span><b id="sumBreakfast">—</b></div>
+        <div class="summary-row"><span>Taxes &amp; fees (16%)</span><b id="sumTax">—</b></div>
+        <div class="summary-row total"><span>Total to pay at hotel</span><b id="sumTotal">—</b></div>
+        <p style="color:var(--muted);font-size:.9rem;margin-top:14px">Free cancellation up to 24 hours before check-in. Check-in from 2:00 PM, check-out until 12:00 PM.</p>
+      </aside>
+    </div>
+
+    <section class="block" style="padding-bottom:10px">
+      <p class="eyebrow">Your Bookings</p>
+      <h2>Saved on this device</h2>
+      <div id="bookingList"></div>
+      <div class="empty" id="bookingEmpty">
+        <h3>No bookings yet</h3>
+        <p>When you confirm a booking above, it will appear here so you can review or cancel it.</p>
+        <a class="btn btn-ghost btn-small" href="#rooms" data-nav="rooms">Browse Rooms</a>
+      </div>
+    </section>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="page" id="page-faq">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="#home" data-nav="home">Home</a> › <b>FAQ</b></nav>
+    <p class="eyebrow">Questions &amp; Answers</p>
+    <h1 style="font-size:clamp(1.9rem,3.6vw,2.9rem)">Before you arrive</h1>
+    <div class="field faq-search"><label for="faqSearch">Search questions</label><input id="faqSearch" type="search" placeholder="Try “check-in”, “parking”, “breakfast”…"></div>
+    <div id="faqList"></div>
+    <div class="empty" id="faqEmpty">
+      <h3>No answers match that search</h3>
+      <p>Try a shorter word, or call us on 0300-1234567 and we will help right away.</p>
+      <button class="btn btn-ghost btn-small" type="button" id="clearFaq">Clear Search</button>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card"><svg viewBox="0 0 24 24"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg><h3>Visit Us</h3><p>48 Main Boulevard, Gulberg III,<br>Lahore, Pakistan (sample address)</p></div>
+      <div class="contact-card"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg><h3>Call or WhatsApp</h3><p><a href="tel:+923001234567">0300-1234567</a><br>Reception open 24 hours</p></div>
+      <div class="contact-card"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><h3>Email</h3><p><a href="mailto:stay@example.com">stay@example.com</a><br>Replies within one working day</p></div>
+    </div>
+  </div>
+  <div style="height:20px"></div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="#home" data-nav="home" style="color:var(--cream)"><span class="logo-mark" aria-hidden="true">A</span><span>The Amber Pearl<small style="color:var(--cream2)">Hotel &amp; Suites · Lahore</small></span></a>
+        <p style="margin-top:16px;max-width:320px">A sample demo hotel website. Rooms, prices, reviews and contact details are sample content shown to demonstrate the design.</p>
+      </div>
+      <div><h3>Explore</h3>
+        <a href="#rooms" data-nav="rooms">Rooms &amp; Suites</a>
+        <a href="#gallery" data-nav="gallery">Gallery</a>
+        <a href="#home" data-nav="home" data-scroll="amenities">Amenities</a>
+        <a href="#home" data-nav="home" data-scroll="offers">Special Offers</a>
+        <a href="#faq" data-nav="faq">FAQ</a>
+      </div>
+      <div><h3>Book</h3>
+        <a href="#book" data-nav="book">Book Online</a>
+        <a href="tel:+923001234567">Call 0300-1234567</a>
+        <a href="https://wa.me/923001234567?text=Hello%2C%20I%20would%20like%20to%20book%20a%20room%20at%20The%20Amber%20Pearl%20Hotel." target="_blank" rel="noopener">WhatsApp Booking</a>
+        <a href="#rooms" data-nav="rooms" data-filter="fav">Your Favourites</a>
+      </div>
+      <div><h3>Hotel</h3>
+        <p style="margin:0 0 8px">48 Main Boulevard, Gulberg III, Lahore (sample address)</p>
+        <p style="margin:0 0 8px">Check-in 2:00 PM · Check-out 12:00 PM</p>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms and Conditions</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year"></span> The Amber Pearl Hotel &amp; Suites — sample demo content.</span>
+      <span>Demo website by Muhammad Ali</span>
+    </div>
+  </div>
+</footer>
+
+<div id="stickyBook">
+  <span>Rooms from PKR 14,500<small>per night, taxes shown at booking</small></span>
+  <a class="btn btn-primary btn-small" href="#book" data-nav="book">Book</a>
+</div>
+
+<div id="radial">
+  <a class="radial-item" href="#book" data-nav="book"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Book</a>
+  <a class="radial-item" href="https://wa.me/923001234567?text=Hello%2C%20I%20would%20like%20to%20book%20a%20room%20at%20The%20Amber%20Pearl%20Hotel." target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 0 1-13.2 8L3 21l1.1-4.6A9 9 0 1 1 21 12Z"/></svg>WhatsApp</a>
+  <a class="radial-item" href="tel:+923001234567"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg>Call</a>
+  <button id="radialBtn" type="button" aria-label="Quick actions" aria-expanded="false">+</button>
+</div>
+
+<button id="toTop" type="button" aria-label="Back to top">
+  <svg class="ring" viewBox="0 0 48 48" aria-hidden="true"><circle id="ringCircle" cx="24" cy="24" r="21" stroke-dasharray="132" stroke-dashoffset="132"></circle></svg>
+  <span class="arrow" aria-hidden="true">↑</span>
+</button>
+
+<div id="cookie" role="region" aria-label="Cookie notice">
+  <p>We use cookies to remember your theme, favourites and bookings on this device. Read our <a href="privacy.html">Privacy Policy</a>.</p>
+  <button class="btn btn-bronze" id="cookieOk" type="button">Accept</button>
+  <button class="btn btn-ghost" id="cookieNo" type="button" style="color:var(--cream);border-color:var(--cream2)">Decline</button>
+</div>
+
+<div id="toasts" aria-live="polite"></div>
+
+<div id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button class="lb-btn" id="lbClose" type="button" aria-label="Close photo viewer">✕</button>
+  <button class="lb-btn" id="lbPrev" type="button" aria-label="Previous photo">‹</button>
+  <div><img id="lbImg" src="" alt=""><p id="lbCap"></p></div>
+  <button class="lb-btn" id="lbNext" type="button" aria-label="Next photo">›</button>
+</div>
+
+<div id="roomModal" role="dialog" aria-modal="true" aria-label="Room details">
+  <div class="modal-card" style="position:relative">
+    <img id="modalImg" src="" alt="">
+    <div class="modal-body">
+      <button class="icon-btn modal-close" id="modalClose" type="button" aria-label="Close room details" style="top:14px;right:14px">✕</button>
+      <h2 id="modalName" style="font-size:1.7rem"></h2>
+      <p id="modalDesc" style="color:var(--muted)"></p>
+      <div class="room-meta" id="modalMeta" style="margin-bottom:14px"></div>
+      <ul id="modalList"></ul>
+      <p style="font-weight:800;font-size:1.15rem" id="modalPrice"></p>
+      <button class="btn btn-primary" id="modalBook" type="button">Book This Room</button>
+    </div>
+  </div>
+</div>
+
+<script>
+"use strict";
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const store={get(k,d){try{const v=localStorage.getItem("amberpearl_"+k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem("amberpearl_"+k,JSON.stringify(v))}catch(e){}}};
+const fmt=n=>"PKR "+Math.round(n).toLocaleString("en-PK");
+const U=id=>"https://images.unsplash.com/"+id+"?w=1000&q=80&auto=format&fit=crop";
+const ROOMS=[
+{id:"deluxe-king",name:"Deluxe King Room",type:"deluxe",price:14500,size:"32 m²",guests:2,bed:"1 king bed",img:U("photo-1611892440504-42a792e24d32"),alt:"Deluxe king room with city view windows",desc:"A bright, quiet room with a king bed, work desk and a marble bathroom — ideal for business and short city stays.",features:["King bed with premium linen","42-inch smart TV","Rain shower and marble bathroom","Work desk and fast Wi-Fi","Tea and coffee maker","City view"]},
+{id:"deluxe-twin",name:"Deluxe Twin Room",type:"deluxe",price:13500,size:"30 m²",guests:2,bed:"2 single beds",img:U("photo-1566665797739-1674de7a421a"),alt:"Deluxe twin room with two single beds",desc:"Two comfortable single beds, generous storage and a calm garden-facing outlook for friends or colleagues travelling together.",features:["Two single beds","Garden view","42-inch smart TV","Rain shower","Tea and coffee maker","In-room safe"]},
+{id:"exec-room",name:"Executive Room",type:"executive",price:21500,size:"40 m²",guests:2,bed:"1 king bed",img:U("photo-1590490360182-c33d57733427"),alt:"Executive room with lounge chair and warm lighting",desc:"Extra space to work and relax, with lounge access, a seating corner and evening turndown service.",features:["Business lounge access","Seating corner and desk","Espresso machine","Bathrobe and slippers","Late check-out on request","High-floor city view"]},
+{id:"exec-balcony",name:"Executive Balcony Room",type:"executive",price:24800,size:"44 m²",guests:3,bed:"1 king bed + sofa bed",img:U("photo-1445019980597-93fa8acb246c"),alt:"Executive room opening onto a private balcony",desc:"Step onto your private balcony for morning coffee over Gulberg, with a sofa bed for a third guest.",features:["Private balcony","Sofa bed for a third guest","Business lounge access","Espresso machine","Rain shower and soaking tub","Sunset view"]},
+{id:"pearl-suite",name:"Pearl Suite",type:"suite",price:42000,size:"68 m²",guests:3,bed:"1 king bed + living room",img:U("photo-1582719478250-c89cae4dc85b"),alt:"Pearl suite bedroom with pool view",desc:"A separate living room, dining table for four and a deep soaking tub — our most loved suite for special occasions.",features:["Separate living and dining area","Deep soaking tub","Breakfast for two included","Fruit platter on arrival","Airport transfer on request","Pool and garden view"]},
+{id:"amber-suite",name:"Amber Presidential Suite",type:"suite",price:68000,size:"110 m²",guests:4,bed:"2 bedrooms + lounge",img:U("photo-1578683010236-d716f9a3f461"),alt:"Presidential suite with elegant dark wood and warm lamps",desc:"Two bedrooms, a private lounge and a dedicated butler service on the top floor, with panoramic views of Lahore.",features:["Two bedrooms and private lounge","Dedicated butler service","Private dining for six","Breakfast and lounge access","Late check-out until 4 PM","Panoramic top-floor view"]},
+{id:"family-room",name:"Family Room",type:"family",price:26500,size:"52 m²",guests:4,bed:"1 king + 2 single beds",img:U("photo-1591088398332-8a7791972843"),alt:"Family room with king bed and extra beds",desc:"Room for the whole family to spread out, with a kids' corner, two televisions and a large bathroom.",features:["Sleeps four comfortably","Kids' corner with games","Two smart TVs","Large family bathroom","Mini fridge","Connecting door option"]},
+{id:"family-suite",name:"Family Garden Suite",type:"family",price:34500,size:"64 m²",guests:5,bed:"2 rooms + garden terrace",img:U("photo-1631049307264-da0ec9d70304"),alt:"Family garden suite bedroom in soft neutral tones",desc:"Two connected rooms opening onto a private garden terrace — children can play outside while you relax inside.",features:["Private garden terrace","Two connected rooms","Sleeps five","Breakfast for children included","Washer access","Direct pool path"]}
+];
+const GALLERY=[
+{img:U("photo-1566073771259-6a8506099945"),cap:"Outdoor pool at dusk",alt:"Hotel outdoor pool with palm trees at dusk",tall:true},
+{img:U("photo-1611892440504-42a792e24d32"),cap:"Deluxe King Room",alt:"Deluxe king room with city view"},
+{img:U("photo-1414235077428-338989a2e8c0"),cap:"The Pearl Restaurant",alt:"Hotel restaurant with elegant table settings"},
+{img:U("photo-1582719478250-c89cae4dc85b"),cap:"Pearl Suite",alt:"Pearl suite bedroom overlooking the pool"},
+{img:U("photo-1544161515-4ab6ce6db874"),cap:"Spa and sauna",alt:"Spa treatment room with towels and candles"},
+{img:U("photo-1520250497591-112f2f40a3f4"),cap:"Poolside loungers",alt:"Resort pool with loungers and umbrellas",tall:true},
+{img:U("photo-1578683010236-d716f9a3f461"),cap:"Amber Presidential Suite",alt:"Presidential suite with warm evening lighting"},
+{img:U("photo-1517248135467-4c7edcad34c4"),cap:"Banquet hall",alt:"Banquet hall arranged for a wedding"},
+{img:U("photo-1534438327276-14e5300c3a48"),cap:"Fitness centre",alt:"Fitness centre with modern equipment"},
+{img:U("photo-1590490360182-c33d57733427"),cap:"Executive Room",alt:"Executive room with lounge chair"}
+];
+const REVIEWS=[
+{text:"The room was spotless, the staff remembered our names, and breakfast by the pool made our anniversary weekend feel truly special.",name:"Ayesha Khan",from:"Islamabad · Pearl Suite",img:U("photo-1494790108377-be9c29b29330")},
+{text:"I stay here on every Lahore business trip. Fast Wi-Fi, a quiet executive floor and check-in that takes two minutes.",name:"Bilal Ahmed",from:"Karachi · Executive Room",img:U("photo-1507003211169-0a1dd7228f2d")},
+{text:"Travelling with three children is never easy, but the family suite and garden terrace made it the most relaxed trip we have had.",name:"Fatima Noor",from:"Faisalabad · Family Garden Suite",img:U("photo-1438761681033-6461ffad8d80")},
+{text:"Clear prices, no surprises at checkout, and the spa is excellent. This is now our first choice whenever we visit Lahore.",name:"Usman Tariq",from:"Multan · Deluxe King Room",img:U("photo-1500648767791-00dcc994a43e")}
+];
+const FAQS=[
+{q:"What time is check-in and check-out?",a:"Check-in starts at 2:00 PM and check-out is until 12:00 PM. Early check-in and late check-out can be arranged at reception, subject to availability."},
+{q:"Is breakfast included in the room price?",a:"Breakfast is included with suites and the Family Garden Suite. For other rooms you can add breakfast during booking for PKR 1,800 per guest, per night."},
+{q:"What is the cancellation policy?",a:"You can cancel free of charge up to 24 hours before your check-in date. Cancellations after that are charged for the first night."},
+{q:"Do you offer airport transfers?",a:"Yes. Our airport transfer service runs around the clock. Add your flight details in the special requests box when booking, or call 0300-1234567."},
+{q:"Is parking available at the hotel?",a:"Yes, secure on-site parking is free for all staying guests, with valet service at the main entrance."},
+{q:"Can I pay at the hotel instead of online?",a:"Yes. This website confirms your booking without payment; you can pay at reception by cash or card when you arrive."},
+{q:"Are children welcome, and do they stay free?",a:"Children are very welcome. Children under 6 stay free in their parents' room, and our family rooms sleep four to five guests comfortably."},
+{q:"Do rooms have Wi-Fi and a work desk?",a:"Every room includes free high-speed Wi-Fi and a work desk. Executive rooms and suites also include business lounge access."}
+];
+const OFFERS=[
+{name:"Weekend Escape",text:"25% off suites, Friday to Sunday",img:U("photo-1582719478250-c89cae4dc85b"),room:"pearl-suite"},
+{name:"Stay 3, Pay 2",text:"Third night free on deluxe rooms",img:U("photo-1611892440504-42a792e24d32"),room:"deluxe-king"},
+{name:"Family Getaway",text:"Kids eat free with family rooms",img:U("photo-1631049307264-da0ec9d70304"),room:"family-room"}
+];
+let favourites=new Set(store.get("favs",[]));
+let recent=store.get("recent",[]);
+let bookings=store.get("bookings",[]);
+let activeFilter="all", searchTerm="";
+const roomById=id=>ROOMS.find(r=>r.id===id)||ROOMS[0];
+const icons={
+users:'<svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.4 3.4-5 6.5-5s5.7 1.6 6.5 5M16 5a3.5 3.5 0 0 1 0 6.6M18.5 15.4c1.7.7 2.7 2.2 3.1 4.6"/></svg>',
+bed:'<svg viewBox="0 0 24 24"><path d="M3 18v-8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v8M3 18h18M3 21v-3M21 21v-3M6 8V6h12v2"/></svg>',
+size:'<svg viewBox="0 0 24 24"><path d="M8 3H3v5M16 3h5v5M8 21H3v-5M16 21h5v-5"/></svg>'};
+function toast(msg){const t=document.createElement("div");t.className="toast";t.textContent=msg;$("#toasts").appendChild(t);setTimeout(()=>{t.classList.add("out");setTimeout(()=>t.remove(),380)},3400)}
+function heartBtn(r){return '<button class="heart'+(favourites.has(r.id)?" on":"")+'" type="button" data-fav="'+r.id+'" aria-label="Save '+r.name+' as favourite" aria-pressed="'+favourites.has(r.id)+'"><svg viewBox="0 0 24 24"><path d="M12 20.5C7 16.5 3.5 13.2 3.5 9.3A4.6 4.6 0 0 1 12 6a4.6 4.6 0 0 1 8.5 3.3c0 3.9-3.5 7.2-8.5 11.2Z"/></svg></button>'}
+function roomCard(r){
+return '<article class="room-card tilt" data-room="'+r.id+'">'
++'<div class="room-media"><img src="'+r.img+'" alt="'+r.alt+'" loading="lazy" onerror="this.remove()">'+heartBtn(r)
++'<span class="room-price">'+fmt(r.price)+' <small>/ night</small></span></div>'
++'<div class="room-body"><h3>'+r.name+'</h3><p>'+r.desc+'</p>'
++'<div class="room-meta"><span>'+icons.users+r.guests+' guests</span><span>'+icons.bed+r.bed+'</span><span>'+icons.size+r.size+'</span></div>'
++'<div class="room-actions"><button class="btn btn-ghost btn-small" type="button" data-view="'+r.id+'">View Details</button>'
++'<button class="btn btn-primary btn-small" type="button" data-book="'+r.id+'">Book Now</button></div></div></article>'}
+function renderRooms(){
+  let list=ROOMS.filter(r=>{
+    if(activeFilter==="fav"&&!favourites.has(r.id))return false;
+    if(activeFilter!=="all"&&activeFilter!=="fav"&&r.type!==activeFilter)return false;
+    if(searchTerm&&!(r.name+" "+r.type+" "+r.desc).toLowerCase().includes(searchTerm))return false;
+    return true});
+  $("#roomGrid").innerHTML=list.map(roomCard).join("");
+  $("#roomEmpty").classList.toggle("show",list.length===0);
+  $("#roomCount").textContent=list.length+" of "+ROOMS.length+" rooms shown"+(searchTerm?' for "'+searchTerm+'"':"");
+  bindCards($("#roomGrid"));bindTilt($("#roomGrid"));
+}
+function renderFeatured(){$("#featuredRail").innerHTML=ROOMS.slice(0,6).map(roomCard).join("");bindCards($("#featuredRail"));bindTilt($("#featuredRail"))}
+function renderRecent(){
+  const list=recent.map(roomById).filter(Boolean);
+  $("#recentSection").style.display=list.length?"":"none";
+  $("#recentRail").innerHTML=list.map(roomCard).join("");
+  bindCards($("#recentRail"));bindTilt($("#recentRail"));
+}
+function refreshHearts(){$$("[data-fav]").forEach(b=>{const on=favourites.has(b.dataset.fav);b.classList.toggle("on",on);b.setAttribute("aria-pressed",on)})}
+function bindCards(scope){
+  scope.querySelectorAll("[data-fav]").forEach(b=>b.onclick=e=>{e.stopPropagation();const id=b.dataset.fav;
+    if(favourites.has(id)){favourites.delete(id);toast(roomById(id).name+" removed from favourites")}
+    else{favourites.add(id);toast(roomById(id).name+" saved to favourites")}
+    store.set("favs",[...favourites]);refreshHearts();if(activeFilter==="fav")renderRooms()});
+  scope.querySelectorAll("[data-view]").forEach(b=>b.onclick=()=>openRoom(b.dataset.view));
+  scope.querySelectorAll("[data-book]").forEach(b=>b.onclick=()=>{selectRoom(b.dataset.book);goPage("book");toast(roomById(b.dataset.book).name+" selected — choose your dates")});
+}
+function bindTilt(scope){
+  if(reduced||!matchMedia("(pointer:fine)").matches)return;
+  scope.querySelectorAll(".tilt").forEach(card=>{
+    card.onpointermove=e=>{const r=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+      card.style.transform="perspective(900px) rotateY("+(x*7)+"deg) rotateX("+(-y*7)+"deg) translateY(-4px)"};
+    card.onpointerleave=()=>{card.style.transform=""};
+  });
+}
+let modalRoom=null;
+function openRoom(id){
+  const r=roomById(id);modalRoom=r;
+  recent=[id,...recent.filter(x=>x!==id)].slice(0,6);store.set("recent",recent);renderRecent();
+  $("#modalImg").src=r.img;$("#modalImg").alt=r.alt;
+  $("#modalName").textContent=r.name;$("#modalDesc").textContent=r.desc;
+  $("#modalMeta").innerHTML="<span>"+icons.users+r.guests+" guests</span><span>"+icons.bed+r.bed+"</span><span>"+icons.size+r.size+"</span>";
+  $("#modalList").innerHTML=r.features.map(f=>"<li>"+f+"</li>").join("");
+  $("#modalPrice").textContent=fmt(r.price)+" per night";
+  $("#roomModal").classList.add("open");$("#modalClose").focus();
+}
+function closeRoom(){$("#roomModal").classList.remove("open")}
+$("#modalClose").onclick=closeRoom;
+$("#roomModal").addEventListener("click",e=>{if(e.target.id==="roomModal")closeRoom()});
+$("#modalBook").onclick=()=>{if(modalRoom)selectRoom(modalRoom.id);closeRoom();goPage("book")};
+
+/* ---------- Navigation ---------- */
+function goPage(name,scrollId){
+  $$(".page").forEach(p=>p.classList.toggle("active",p.id==="page-"+name));
+  $$("nav.main a[data-nav]").forEach(a=>a.classList.toggle("active",a.dataset.nav===name));
+  $("#drawer").classList.remove("open");$("#burger").setAttribute("aria-expanded","false");
+  closeMega();closeRadial();
+  if(location.hash!=="#"+name)history.replaceState(null,"","#"+name);
+  if(scrollId){setTimeout(()=>{const el=document.getElementById(scrollId);if(el)el.scrollIntoView({behavior:reduced?"auto":"smooth"})},60)}
+  else window.scrollTo({top:0,behavior:reduced?"auto":"smooth"});
+  if(name==="rooms")requestAnimationFrame(movePill);
+}
+document.addEventListener("click",e=>{
+  const a=e.target.closest("[data-nav]");if(!a)return;
+  e.preventDefault();
+  if(a.dataset.filter)setFilter(a.dataset.filter);
+  goPage(a.dataset.nav,a.dataset.scroll);
+});
+$("#burger").onclick=()=>{const d=$("#drawer"),open=d.classList.toggle("open");$("#burger").setAttribute("aria-expanded",open)};
+/* Mega menu */
+const mega=$("#mega"),megaBtn=$("#megaBtn");
+function closeMega(){mega.classList.remove("open");megaBtn.setAttribute("aria-expanded","false")}
+megaBtn.onclick=e=>{e.stopPropagation();const open=mega.classList.toggle("open");megaBtn.setAttribute("aria-expanded",open)};
+document.addEventListener("click",e=>{if(mega.classList.contains("open")&&!mega.contains(e.target))closeMega()});
+document.addEventListener("keydown",e=>{
+  if(e.key==="Escape"){closeMega();closeRoom();closeLightbox();closeRadial();$("#drawer").classList.remove("open")}
+  if($("#lightbox").classList.contains("open")){if(e.key==="ArrowRight")stepLb(1);if(e.key==="ArrowLeft")stepLb(-1)}
+});
+/* Theme */
+const savedTheme=store.get("theme",null);
+if(savedTheme)document.documentElement.dataset.theme=savedTheme;
+$("#themeBtn").onclick=()=>{
+  const btn=$("#themeBtn");btn.classList.add("squash");
+  setTimeout(()=>btn.classList.remove("squash"),380);
+  const next=document.documentElement.dataset.theme==="dark"?"light":"dark";
+  document.documentElement.dataset.theme=next;store.set("theme",next);
+  toast(next==="dark"?"Dark theme on":"Light theme on");
+};
+/* Search expand */
+$("#searchBtn").onclick=()=>{
+  const w=$("#searchWrap"),open=w.classList.toggle("open");
+  if(open)$("#topSearch").focus();
+};
+let searchTimer;
+$("#topSearch").addEventListener("input",e=>{
+  clearTimeout(searchTimer);
+  searchTimer=setTimeout(()=>{searchTerm=e.target.value.trim().toLowerCase();renderRooms();if(searchTerm)goPage("rooms")},320);
+});
+$("#clearRoomSearch").onclick=()=>{searchTerm="";$("#topSearch").value="";setFilter("all");renderRooms()};
+/* Filter tabs with pill glide */
+function movePill(){
+  const on=$("#roomTabs button.on"),pill=$("#tabPill");if(!on)return;
+  pill.style.left=on.offsetLeft+"px";pill.style.width=on.offsetWidth+"px";
+}
+function setFilter(f){
+  activeFilter=f;
+  $$("#roomTabs button").forEach(b=>b.classList.toggle("on",b.dataset.filter===f));
+  renderRooms();requestAnimationFrame(movePill);
+}
+$$("#roomTabs button").forEach(b=>b.onclick=()=>setFilter(b.dataset.filter));
+addEventListener("resize",movePill);
+/* Marquee */
+(function(){
+  const words=["Outdoor Pool","Pearl Restaurant","Spa & Sauna","Family Suites","Free Parking","Business Lounge","Banquet Hall","24-Hour Reception"];
+  const chunk="<span>"+words.map(w=>w+" <i>◆</i>").join("")+"</span>";
+  $("#marqueeTrack").innerHTML=chunk+chunk;
+})();
+/* Counters */
+const counterIO=new IntersectionObserver(es=>es.forEach(en=>{
+  if(!en.isIntersecting)return;counterIO.unobserve(en.target);
+  const el=en.target,end=+el.dataset.count,dec=+(el.dataset.decimal||0),t0=performance.now(),dur=reduced?1:1600;
+  (function tick(t){const p=Math.min(1,(t-t0)/dur),v=end*(1-Math.pow(1-p,3));
+    el.textContent=dec?(v/10).toFixed(1):Math.round(v).toLocaleString("en-PK");
+    if(p<1)requestAnimationFrame(tick)})(t0);
+}),{threshold:.5});
+$$("[data-count]").forEach(el=>counterIO.observe(el));
+/* Reveal on scroll */
+const revealIO=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add("in");revealIO.unobserve(en.target)}}),{threshold:.12});
+$$(".reveal").forEach(el=>revealIO.observe(el));
+/* Hero parallax */
+if(!reduced&&matchMedia("(pointer:fine)").matches){
+  const hv=$("#heroVisual");
+  hv.addEventListener("pointermove",e=>{
+    const r=hv.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+    hv.querySelectorAll("[data-depth]").forEach(el=>{const d=+el.dataset.depth;el.style.translate=(-x*d)+"px "+(-y*d)+"px"});
+  });
+  hv.addEventListener("pointerleave",()=>hv.querySelectorAll("[data-depth]").forEach(el=>el.style.translate=""));
+}
+/* Magnetic buttons */
+if(!reduced&&matchMedia("(pointer:fine)").matches){
+  $$(".magnetic").forEach(btn=>{
+    btn.addEventListener("pointermove",e=>{const r=btn.getBoundingClientRect();
+      btn.style.transform="translate("+((e.clientX-r.left-r.width/2)*.18)+"px,"+((e.clientY-r.top-r.height/2)*.28)+"px)"});
+    btn.addEventListener("pointerleave",()=>btn.style.transform="");
+  });
+}
+/* Drag rails */
+$$(".rail").forEach(rail=>{
+  let down=false,startX=0,startScroll=0,moved=false;
+  rail.addEventListener("pointerdown",e=>{down=true;moved=false;startX=e.clientX;startScroll=rail.scrollLeft});
+  rail.addEventListener("pointermove",e=>{if(!down)return;const dx=e.clientX-startX;
+    if(Math.abs(dx)>6){moved=true;rail.classList.add("dragging")}rail.scrollLeft=startScroll-dx});
+  ["pointerup","pointercancel","pointerleave"].forEach(ev=>rail.addEventListener(ev,()=>{down=false;rail.classList.remove("dragging")}));
+  rail.addEventListener("click",e=>{if(moved){e.preventDefault();e.stopPropagation();moved=false}},true);
+});
+/* Gallery + lightbox */
+$("#galleryGrid").innerHTML=GALLERY.map((g,i)=>'<button class="g-item'+(g.tall?" tall":"")+'" type="button" data-lb="'+i+'" aria-label="View photo: '+g.cap+'"><img src="'+g.img+'" alt="'+g.alt+'" loading="lazy" onerror="this.remove()"><span>'+g.cap+'</span></button>').join("");
+let lbIndex=0;
+function showLb(i){
+  lbIndex=(i+GALLERY.length)%GALLERY.length;const g=GALLERY[lbIndex];
+  const img=$("#lbImg");img.src=g.img;img.alt=g.alt;
+  $("#lbCap").textContent=g.cap+"  ·  "+(lbIndex+1)+" of "+GALLERY.length;
+}
+function openLightbox(i){showLb(i);$("#lightbox").classList.add("open");$("#lbClose").focus()}
+function closeLightbox(){$("#lightbox").classList.remove("open")}
+function stepLb(d){showLb(lbIndex+d)}
+$$("[data-lb]").forEach(b=>b.onclick=()=>openLightbox(+b.dataset.lb));
+$("#lbClose").onclick=closeLightbox;$("#lbPrev").onclick=()=>stepLb(-1);$("#lbNext").onclick=()=>stepLb(1);
+$("#lightbox").addEventListener("click",e=>{if(e.target.id==="lightbox")closeLightbox()});
+(function(){
+  let sx=null;const img=$("#lbImg");
+  img.addEventListener("pointerdown",e=>sx=e.clientX);
+  img.addEventListener("pointerup",e=>{if(sx===null)return;const dx=e.clientX-sx;
+    if(Math.abs(dx)>45)stepLb(dx<0?1:-1);sx=null});
+})();
+/* Testimonials carousel */
+let tstIndex=0,tstTimer=null;
+$("#tstTrack").innerHTML=REVIEWS.map(r=>'<div class="tst-slide"><img class="avatar" src="'+r.img+'" alt="Portrait of '+r.name+'" loading="lazy" onerror="this.style.display=\'none\'"><div class="stars" aria-label="5 star review">★★★★★</div><blockquote>“'+r.text+'”</blockquote><cite>'+r.name+'</cite><small>'+r.from+'</small></div>').join("");
+$("#tstDots").innerHTML=REVIEWS.map((r,i)=>'<button class="dot'+(i===0?" on":"")+'" type="button" data-dot="'+i+'" aria-label="Show review '+(i+1)+'"></button>').join("");
+function showTst(i){
+  tstIndex=(i+REVIEWS.length)%REVIEWS.length;
+  $("#tstTrack").style.transform="translateX(-"+(tstIndex*100)+"%)";
+  $$("#tstDots .dot").forEach((d,j)=>d.classList.toggle("on",j===tstIndex));
+}
+function tstAuto(){clearInterval(tstTimer);if(!reduced)tstTimer=setInterval(()=>showTst(tstIndex+1),5200)}
+$("#tstPrev").onclick=()=>{showTst(tstIndex-1);tstAuto()};
+$("#tstNext").onclick=()=>{showTst(tstIndex+1);tstAuto()};
+$$("#tstDots .dot").forEach(d=>d.onclick=()=>{showTst(+d.dataset.dot);tstAuto()});
+$("#tstBox").addEventListener("pointerenter",()=>clearInterval(tstTimer));
+$("#tstBox").addEventListener("pointerleave",tstAuto);
+(function(){let sx=null;const box=$("#tstBox");
+  box.addEventListener("pointerdown",e=>sx=e.clientX);
+  box.addEventListener("pointerup",e=>{if(sx===null)return;const dx=e.clientX-sx;
+    if(Math.abs(dx)>45){showTst(tstIndex+(dx<0?1:-1));tstAuto()}sx=null});
+})();
+tstAuto();
+/* Offers fan-out + countdown */
+$("#fanCards").innerHTML=OFFERS.map(o=>'<button class="fan-card" type="button" data-offer-room="'+o.room+'" aria-label="Book offer: '+o.name+'"><img src="'+o.img+'" alt="'+o.name+' offer at The Amber Pearl" loading="lazy" onerror="this.remove()"><span class="cap"><h3>'+o.name+'</h3><p>'+o.text+'</p></span></button>').join("");
+$$("[data-offer-room]").forEach(b=>b.onclick=()=>{selectRoom(b.dataset.offerRoom);goPage("book");toast("Offer room selected — pick your dates to see the price")});
+$("[data-offer-book]").onclick=()=>{selectRoom("pearl-suite");goPage("book");toast("Weekend Escape: Pearl Suite selected")};
+$("#fanCards").addEventListener("click",e=>{if(matchMedia("(hover:none)").matches)$("#fanCards").classList.toggle("open")});
+(function(){
+  const now=new Date(),end=new Date(now);end.setDate(now.getDate()+((7-now.getDay())%7||7));end.setHours(23,59,59,999);
+  function tick(){
+    let diff=Math.max(0,end-new Date());
+    const d=Math.floor(diff/864e5),h=Math.floor(diff/36e5)%24,m=Math.floor(diff/6e4)%60,s=Math.floor(diff/1e3)%60;
+    $("#cdD").textContent=d;$("#cdH").textContent=String(h).padStart(2,"0");
+    $("#cdM").textContent=String(m).padStart(2,"0");$("#cdS").textContent=String(s).padStart(2,"0");
+  }
+  tick();setInterval(tick,1000);
+})();
+
+/* ---------- Booking ---------- */
+const roomOptions=ROOMS.map(r=>'<option value="'+r.id+'">'+r.name+" — "+fmt(r.price)+" / night</option>").join("");
+$("#bkRoom").innerHTML=roomOptions;$("#qRoom").innerHTML=roomOptions;
+const todayStr=()=>{const d=new Date();return d.toISOString().slice(0,10)};
+const plusDays=(base,n)=>{const d=new Date(base);d.setDate(d.getDate()+n);return d.toISOString().slice(0,10)};
+function initDates(){
+  const t=todayStr();
+  ["#qIn","#bkIn"].forEach(s=>{$(s).min=t;$(s).value=plusDays(t,1)});
+  ["#qOut","#bkOut"].forEach(s=>{$(s).min=plusDays(t,1);$(s).value=plusDays(t,3)});
+}
+function nights(){const a=new Date($("#bkIn").value),b=new Date($("#bkOut").value);
+  return Math.round((b-a)/864e5)}
+function prettyDate(v){if(!v)return"—";return new Date(v+"T12:00:00").toLocaleDateString("en-GB",{weekday:"short",day:"numeric",month:"short",year:"numeric"})}
+function updateSummary(){
+  const r=roomById($("#bkRoom").value),n=nights(),g=+$("#bkGuests").value;
+  $("#sumImg").src=r.img;$("#sumImg").alt=r.alt;$("#sumRoom").textContent=r.name;
+  $("#sumIn").textContent=prettyDate($("#bkIn").value);
+  $("#sumOut").textContent=prettyDate($("#bkOut").value);
+  $("#sumNights").textContent=n>0?n:"—";$("#sumGuests").textContent=g;
+  if(n>0){
+    const roomTotal=r.price*n;
+    const breakfast=$("#bkBreakfast").checked?1800*g*n:0;
+    const tax=(roomTotal+breakfast)*.16;
+    $("#sumRateLabel").textContent=fmt(r.price)+" × "+n+(n===1?" night":" nights");
+    $("#sumRate").textContent=fmt(roomTotal);
+    $("#sumBreakfastRow").style.display=breakfast?"flex":"none";
+    $("#sumBreakfast").textContent=fmt(breakfast);
+    $("#sumTax").textContent=fmt(tax);
+    $("#sumTotal").textContent=fmt(roomTotal+breakfast+tax);
+    return{room:r,nights:n,guests:g,total:roomTotal+breakfast+tax};
+  }
+  ["#sumRate","#sumTax","#sumTotal"].forEach(s=>$(s).textContent="—");
+  return null;
+}
+function selectRoom(id){$("#bkRoom").value=id;$("#qRoom").value=id;updateSummary()}
+["#bkRoom","#bkIn","#bkOut","#bkGuests","#bkBreakfast"].forEach(s=>$(s).addEventListener("change",updateSummary));
+$("#bkIn").addEventListener("change",()=>{const v=$("#bkIn").value;if(v){$("#bkOut").min=plusDays(v,1);if($("#bkOut").value<=v)$("#bkOut").value=plusDays(v,1);updateSummary()}});
+$("#qIn").addEventListener("change",()=>{const v=$("#qIn").value;if(v&&$("#qOut").value<=v)$("#qOut").value=plusDays(v,1)});
+$("#quickBook").addEventListener("submit",e=>{
+  e.preventDefault();
+  selectRoom($("#qRoom").value);
+  $("#bkIn").value=$("#qIn").value;$("#bkOut").value=$("#qOut").value;$("#bkGuests").value=$("#qGuests").value;
+  const s=updateSummary();goPage("book");
+  if(s)toast(s.nights+(s.nights===1?" night":" nights")+" · total "+fmt(s.total)+" — add your details to confirm");
+});
+function setErr(input,msg,bad){input.classList.toggle("err",bad);const m=$(msg);if(m)m.classList.toggle("show",bad);return!bad}
+function validateBooking(){
+  let ok=true;
+  const t=todayStr();
+  ok=setErr($("#bkIn"),"#msgIn",!$("#bkIn").value||$("#bkIn").value<t)&&ok;
+  ok=setErr($("#bkOut"),"#msgOut",nights()<=0)&&ok;
+  ok=setErr($("#bkName"),"#msgName",$("#bkName").value.trim().length<3)&&ok;
+  ok=setErr($("#bkPhone"),"#msgPhone",!/^[+\d][\d\s-]{9,15}$/.test($("#bkPhone").value.trim()))&&ok;
+  const em=$("#bkEmail").value.trim();
+  ok=setErr($("#bkEmail"),"#msgEmail",em!==""&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em))&&ok;
+  const consent=$("#bkConsent").checked;
+  $("#msgConsent").style.display=consent?"none":"block";ok=consent&&ok;
+  return ok;
+}
+$("#bookForm").addEventListener("submit",e=>{
+  e.preventDefault();
+  if($("#bkWebsite").value){toast("Booking received. Thank you!");return}
+  if(!validateBooking()){toast("Please check the highlighted fields");return}
+  const s=updateSummary();if(!s)return;
+  const btn=$("#bkSubmit"),fill=btn.querySelector(".fill"),label=btn.querySelector(".btn-label");
+  btn.classList.add("loading");label.textContent="Confirming…";
+  let p=0;const iv=setInterval(()=>{p+=20;fill.style.width=p+"%";
+    if(p>=100){clearInterval(iv);
+      const booking={ref:"AP-"+Math.random().toString(36).slice(2,8).toUpperCase(),roomId:s.room.id,
+        checkIn:$("#bkIn").value,checkOut:$("#bkOut").value,nights:s.nights,guests:s.guests,
+        name:$("#bkName").value.trim(),phone:$("#bkPhone").value.trim(),
+        breakfast:$("#bkBreakfast").checked,total:Math.round(s.total),created:Date.now()};
+      bookings.unshift(booking);store.set("bookings",bookings);renderBookings();
+      btn.classList.remove("loading");fill.style.width="0";label.textContent="Confirm Booking";
+      toast("Booking confirmed · Reference "+booking.ref);
+      $("#bookingList").scrollIntoView({behavior:reduced?"auto":"smooth",block:"center"});
+    }},reduced?10:180);
+});
+$("#waBook").onclick=()=>{
+  const s=updateSummary();const r=roomById($("#bkRoom").value);
+  const lines=["Hello, I would like to book a room at The Amber Pearl Hotel & Suites.",
+    "Room: "+r.name,
+    "Check-in: "+prettyDate($("#bkIn").value),
+    "Check-out: "+prettyDate($("#bkOut").value),
+    "Guests: "+$("#bkGuests").value];
+  if(s)lines.push("Nights: "+s.nights,"Estimated total: "+fmt(s.total));
+  if($("#bkName").value.trim())lines.push("Name: "+$("#bkName").value.trim());
+  window.open("https://wa.me/923001234567?text="+encodeURIComponent(lines.join("\n")),"_blank","noopener");
+};
+function renderBookings(){
+  $("#bookingEmpty").classList.toggle("show",bookings.length===0);
+  $("#bookingList").innerHTML=bookings.map(b=>{const r=roomById(b.roomId);
+    return '<div class="booking-item"><img src="'+r.img+'" alt="'+r.alt+'" loading="lazy" onerror="this.style.display=\'none\'">'
+    +'<div class="grow"><h3>'+r.name+'</h3><p>'+prettyDate(b.checkIn)+" → "+prettyDate(b.checkOut)+" · "+b.nights+(b.nights===1?" night":" nights")+" · "+b.guests+" guests"+(b.breakfast?" · breakfast included":"")+'</p>'
+    +'<p>Guest: '+b.name+" · Reference "+b.ref+" · <b>"+fmt(b.total)+"</b> to pay at hotel</p></div>"
+    +'<button class="hold-btn" type="button" data-cancel="'+b.ref+'" aria-label="Hold to cancel booking '+b.ref+'"><span class="hold-fill"></span><span>Hold to Cancel</span></button></div>'}).join("");
+  $$("[data-cancel]").forEach(btn=>{
+    const fill=btn.querySelector(".hold-fill");let timer=null,start=0;
+    const begin=e=>{e.preventDefault();start=performance.now();
+      const step=t=>{const p=Math.min(1,(t-start)/1100);fill.style.width=(p*100)+"%";
+        if(p<1)timer=requestAnimationFrame(step);
+        else{bookings=bookings.filter(x=>x.ref!==btn.dataset.cancel);store.set("bookings",bookings);
+          renderBookings();toast("Booking "+btn.dataset.cancel+" cancelled")}};
+      timer=requestAnimationFrame(step)};
+    const stop=()=>{cancelAnimationFrame(timer);fill.style.width="0"};
+    btn.addEventListener("pointerdown",begin);
+    ["pointerup","pointerleave","pointercancel"].forEach(ev=>btn.addEventListener(ev,stop));
+    btn.addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&!e.repeat)begin(e)});
+    btn.addEventListener("keyup",stop);
+  });
+}
+/* ---------- FAQ ---------- */
+function renderFaq(term){
+  const list=FAQS.filter(f=>!term||(f.q+" "+f.a).toLowerCase().includes(term));
+  $("#faqList").innerHTML=list.map(f=>'<div class="acc"><button type="button" aria-expanded="false">'+f.q+'<span class="chev" aria-hidden="true">▾</span></button><div class="acc-body"><p>'+f.a+'</p></div></div>').join("");
+  $("#faqEmpty").classList.toggle("show",list.length===0);
+  $$("#faqList .acc button").forEach(btn=>btn.onclick=()=>{
+    const acc=btn.parentElement,body=acc.querySelector(".acc-body"),open=acc.classList.contains("open");
+    $$("#faqList .acc").forEach(a=>{a.classList.remove("open");a.querySelector(".acc-body").style.maxHeight="0";a.querySelector("button").setAttribute("aria-expanded","false")});
+    if(!open){acc.classList.add("open");body.style.maxHeight=body.scrollHeight+"px";btn.setAttribute("aria-expanded","true")}
+  });
+}
+let faqTimer;
+$("#faqSearch").addEventListener("input",e=>{clearTimeout(faqTimer);
+  faqTimer=setTimeout(()=>renderFaq(e.target.value.trim().toLowerCase()),220)});
+$("#clearFaq").onclick=()=>{$("#faqSearch").value="";renderFaq("")};
+/* ---------- Floating UI ---------- */
+const radial=$("#radial");
+function closeRadial(){radial.classList.remove("open");$("#radialBtn").setAttribute("aria-expanded","false")}
+$("#radialBtn").onclick=e=>{e.stopPropagation();const open=radial.classList.toggle("open");$("#radialBtn").setAttribute("aria-expanded",open)};
+document.addEventListener("click",e=>{if(radial.classList.contains("open")&&!radial.contains(e.target))closeRadial()});
+function onScroll(){
+  const h=document.documentElement,max=h.scrollHeight-innerHeight,p=max>0?scrollY/max:0;
+  $("#progress").style.width=(p*100)+"%";
+  $("#ringCircle").style.strokeDashoffset=132-(132*p);
+  $("#toTop").classList.toggle("show",scrollY>600);
+  $("#stickyBook").classList.toggle("show",scrollY>520&&!$("#page-book").classList.contains("active"));
+}
+addEventListener("scroll",onScroll,{passive:true});
+$("#toTop").onclick=()=>window.scrollTo({top:0,behavior:reduced?"auto":"smooth"});
+/* Cookie strip */
+if(!store.get("cookie",null)){
+  setTimeout(()=>{$("#cookie").classList.add("show");document.body.classList.add("cookie-on")},1600);
+}
+function cookieChoice(v){store.set("cookie",v);$("#cookie").classList.remove("show");document.body.classList.remove("cookie-on");
+  toast(v==="accepted"?"Thanks — cookie preferences saved":"Cookies declined — only essentials will be used")}
+$("#cookieOk").onclick=()=>cookieChoice("accepted");
+$("#cookieNo").onclick=()=>cookieChoice("declined");
+/* ---------- Init ---------- */
+$("#year").textContent=new Date().getFullYear();
+initDates();renderFeatured();renderRooms();renderRecent();renderBookings();renderFaq("");updateSummary();
+const startPage=(location.hash||"#home").slice(1);
+if(["home","rooms","gallery","book","faq"].includes(startPage))goPage(startPage);
+requestAnimationFrame(movePill);onScroll();
+setTimeout(()=>$("#skeleton").classList.add("done"),reduced?60:650);
+</script>
+</body>
+</html>
